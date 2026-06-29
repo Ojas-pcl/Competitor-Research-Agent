@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+crewai
+langchain-google-genai
+google-generativeai
+requests
+beautifulsoup4
+python-dotenv
+sse-starlette
+tenacity
