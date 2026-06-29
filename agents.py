@@ -67,7 +67,7 @@ def build_llm() -> RetryingLLM:
     # "gemini/<model-name>" and pick up GEMINI_API_KEY from the environment.
     os.environ.setdefault("GEMINI_API_KEY", api_key)
     return RetryingLLM(
-        model="gemini/gemini-2.5-flash-lite",
+        model="gemini/gemini-3.1-flash-lite",
         api_key=api_key,
     )
 
